@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio &amp; Selected Work — Thabo Dlamini</title>
+  <meta name="description"
+    content="Selected portfolio work and case studies by Thabo Dlamini across UX/UI product design, brand identity, websites, motion, and sound." />
+  <link rel="icon" type="image/png" href="../elements/Home Button logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200..800&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700;800&display=swap" />
+  <link rel="stylesheet" href="portfolio-base.css?v=3" />
+  <link rel="stylesheet" href="work.css?v=6" />
+  <script src="shared-nav.js?v=2" defer></script>
+  <script src="work.js?v=2" defer></script>
+</head>
+
+<body>
+  <header class="nav-wrapper is-top">
+    <a class="nav-brand" href="../" aria-label="Thabo Dlamini — CV and Home">
+      <img src="../elements/Home Button logo.png" alt="Thabo Dlamini" class="nav-brand__img" />
+    </a>
+
+    <nav class="nav-links" aria-label="Primary">
+      <a class="nav-link" href="../"><span class="nav-link__title">CV / Profile</span></a>
+      <a class="nav-link" href="../#about"><span class="nav-link__title">About</span></a>
+      <a class="nav-link" href="./" aria-current="page"><span class="nav-link__title">Portfolio</span></a>
+      <a class="nav-link" href="../#contact"><span class="nav-link__title">Contact</span></a>
+    </nav>
+
+    <div class="nav-right">
+      <a class="nav-cv-link" href="../cv/thabo-dlamini-master-cv.pdf" download="Thabo-Dlamini-Master-CV.pdf">Download
+        CV</a>
+    </div>
+
+    <button type="button" class="nav-burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+    </button>
+  </header>
+
+  <nav id="mobile-menu" class="mobile-menu" aria-label="Mobile navigation" aria-hidden="true">
+    <div class="mobile-menu__links">
+      <a class="mobile-menu__link" href="../">
+        <span class="mobile-menu__index">01</span>
+        <span class="mobile-menu__label">CV / Profile</span>
+
+      </a>
+      <a class="mobile-menu__link" href="../#about">
+        <span class="mobile-menu__index">02</span>
+        <span class="mobile-menu__label">About</span>
+
+      </a>
+      <a class="mobile-menu__link" href="./" aria-current="page">
+        <span class="mobile-menu__index">03</span>
+        <span class="mobile-menu__label">Portfolio</span>
+
+      </a>
+      <a class="mobile-menu__link" href="../#contact">
+        <span class="mobile-menu__index">04</span>
+        <span class="mobile-menu__label">Contact</span>
+
+      </a>
+    </div>
+    <div class="mobile-menu__footer">
+      <span class="mobile-menu__eyebrow">Thabo Dlamini &mdash; Portfolio</span>
+      <a class="nav-cv-link" href="../cv/thabo-dlamini-master-cv.pdf" download="Thabo-Dlamini-Master-CV.pdf">Download
+        CV</a>
+    </div>
+  </nav>
+
+  <main class="work-gallery" aria-label="Selected work gallery" style="--scene-count: 12;">
+    <section class="work-gallery__stage" id="work-stage" aria-live="polite">
+      <div class="work-gallery__media-stack" aria-hidden="true">
+        <div class="work-gallery__scene is-active" data-title="Haus of Taste" data-href="./haus-of-taste/">
+          <div class="work-gallery__haus-hero" style="background-image: url('../work-gallery/hot-bg.webp');">
+            <img class="work-gallery__haus-phone" src="../work-gallery/hot-iphone.webp" alt="Haus of Taste app"
+              draggable="false" />
+            <img class="work-gallery__haus-logo" src="../work-gallery/hot-logo.webp" alt="Haus of Taste"
+              draggable="false" />
+          </div>
+        </div>
+
+        <div class="work-gallery__scene" data-title="Trace" data-href="./trace/">
+          <video class="work-gallery__media" poster="../work-gallery/Trace-poster.jpg" muted loop playsinline
+            preload="metadata" aria-label="Trace" disablepictureinpicture>
+            <source src="../work-gallery/Trace.webm" type="video/webm" />
+            <source src="../work-gallery/Trace.mp4" type="video/mp4" />
+          </video>
+        </div>
+
+        <div class="work-gallery__scene" data-title="Trinity Energy" data-href="./trinity-energy/">
+          <img class="work-gallery__media" src="../work-gallery/trinity-energy-warehouse.webp" alt="Trinity Energy"
+            draggable="false" />
+        </div>
+
+        <div class="work-gallery__scene" data-title="Star 919 FM" data-href="./star-919-fm/">
+          <video class="work-gallery__media" poster="../case-studies/Star919/website_lightweight_video-poster.jpg" muted
+            loop playsinline preload="metadata" aria-label="Star 919 FM" disablepictureinpicture>
+            <source src="../case-studies/Star919/website_lightweight_video.webm" type="video/webm" />
+            <source src="../case-studies/Star919/website_lightweight_video.mp4" type="video/mp4" />
+          </video>
+        </div>
+
+        <div class="work-gallery__scene" data-title="Bitsync" data-href="./bitsync/">
+          <video class="work-gallery__media" poster="../case-studies/Bitsync/budget-device-mockup.webp" muted loop
+            playsinline preload="metadata" aria-label="Bitsync" disablepictureinpicture>
+            <source src="../work-gallery/bitsync_web_optimized.mp4" type="video/mp4" />
+          </video>
+        </div>
+
+        <!-- Hidden for now: The Joint
+        <div class="work-gallery__scene" data-title="The Joint" data-href="./the-joint/">
+          <img class="work-gallery__media" src="../selected-work/The_Joint_web_optimized.webp" alt="The Joint"
+            draggable="false" />
+        </div>
+        -->
+
+        <div class="work-gallery__scene" data-title="Galleon" data-href="./galleon/">
+          <img class="work-gallery__media" src="../selected-work/Galleon.png"
+            alt="Galleon Pharmacy branding and visual design" draggable="false" />
+        </div>
+
+        <div class="work-gallery__scene" data-title="Tyrebox" data-href="./tyrebox/">
+          <img class="work-gallery__media" src="../selected-work/Tyrebox.png"
+            alt="Tyrebox brand design and visual assets" draggable="false" />
+        </div>
+
+        <div class="work-gallery__scene" data-title="Shell" data-href="./shell/">
+          <video class="work-gallery__media" poster="../selected-work/Shell.webp" muted loop playsinline
+            preload="metadata" aria-label="Shell" disablepictureinpicture>
+            <source src="../images/Shell.webm" type="video/webm" />
+          </video>
+        </div>
+
+        <div class="work-gallery__scene" data-title="Essops" data-href="./essops/">
+          <img class="work-gallery__media work-gallery__media--contain work-gallery__media--essops"
+            src="../selected-work/Essops.webp" alt="Essops Home furniture and interior campaign" draggable="false" />
+          <img class="work-gallery__essops-logo" src="../images/essops-long-logo.webp" alt="Essops Home"
+            draggable="false" />
+        </div>
+
+        <div class="work-gallery__scene" data-title="Hi Q" data-href="./hi-q/">
+          <img class="work-gallery__media work-gallery__media--contain work-gallery__media--hiq"
+            src="../selected-work/HiQ.webp" alt="Hi Q and Dunlop tyres retail campaign" draggable="false" />
+          <img class="work-gallery__hiq-logo" src="../case-studies/hi-q/hiq-logo.webp" alt="Hi Q The 1 You Can Trust"
+            draggable="false" />
+        </div>
+
+        <div class="work-gallery__scene" data-title="Bubbles Plastics" data-href="./bubbles/">
+          <img class="work-gallery__media" src="../selected-work/Bubbles.webp"
+            alt="Bubbles Plastics brand identity and packaging" draggable="false" />
+        </div>
+
+        <div class="work-gallery__scene" data-title="One Piece" data-href="./one-piece/">
+          <video class="work-gallery__media" poster="../selected-work/OnePiece.webp" muted loop playsinline
+            preload="metadata" aria-label="One Piece" disablepictureinpicture>
+            <source src="../images/OnePiece-under-1mb.webm" type="video/webm" />
+          </video>
+        </div>
+
+        <!-- Hidden for now: Nike
+        <div class="work-gallery__scene" data-title="Nike" data-href="./nike/">
+          <img class="work-gallery__media" src="../selected-work/Nike.webp"
+            alt="Nike Air Jordan web and app redesign concept" draggable="false" />
+        </div>
+        -->
+      </div>
+
+      <div class="work-gallery__title-stack">
+        <h1 class="work-gallery__title is-active" data-hidden="true" style="visibility: hidden;" aria-hidden="true">
+          <span class="work-gallery__title-text">Haus of Taste</span>
+        </h1>
+        <h2 class="work-gallery__title" data-hidden="true" style="visibility: hidden;" aria-hidden="true">
+          <span class="work-gallery__title-text">Trace</span>
+        </h2>
+        <h2 class="work-gallery__title" data-hidden="true" style="visibility: hidden;" aria-hidden="true">
+          <span class="work-gallery__title-text">Trinity Energy</span>
+        </h2>
+        <h2 class="work-gallery__title" data-hidden="true" style="visibility: hidden;" aria-hidden="true">
+          <span class="work-gallery__title-text">Star 919 FM</span>
+        </h2>
+        <h2 class="work-gallery__title" aria-hidden="true">
+          <span class="work-gallery__title-text work-gallery__title-text--fade">Bitsync</span>
+        </h2>
+        <!-- Hidden for now: The Joint
+        <h2 class="work-gallery__title" aria-hidden="true">
+          <img class="work-gallery__title-logo" src="../selected-work/The Joint logo.png" alt="The Joint"
+            draggable="false" />
+        </h2>
+        -->
+        <h2 class="work-gallery__title" aria-hidden="true">
+          <span class="work-gallery__title-text">Galleon</span>
+        </h2>
+        <h2 class="work-gallery__title work-gallery__title--off" data-hidden="true" aria-hidden="true">
+          <span class="work-gallery__title-text">Tyrebox</span>
+        </h2>
+        <h2 class="work-gallery__title work-gallery__title--off" data-hidden="true" aria-hidden="true">
+          <span class="work-gallery__title-text">Shell</span>
+        </h2>
+        <h2 class="work-gallery__title work-gallery__title--off" data-hidden="true" aria-hidden="true">
+          <span class="work-gallery__title-text">Essops</span>
+        </h2>
+        <h2 class="work-gallery__title work-gallery__title--off" data-hidden="true" aria-hidden="true">
+          <span class="work-gallery__title-text">Hi Q</span>
+        </h2>
+        <h2 class="work-gallery__title work-gallery__title--off" data-hidden="true" aria-hidden="true">
+          <span class="work-gallery__title-text">Bubbles</span>
+        </h2>
+        <h2 class="work-gallery__title work-gallery__title--off" data-hidden="true" aria-hidden="true">
+          <span class="work-gallery__title-text">One Piece</span>
+        </h2>
+        <!-- Hidden for now: Nike
+        <h2 class="work-gallery__title work-gallery__title--off" data-hidden="true" aria-hidden="true">
+          <span class="work-gallery__title-text">Nike</span>
+        </h2>
+        -->
+      </div>
+
+      <a id="work-case-link" class="work-gallery__case-link" href="./haus-of-taste/"
+        aria-label="View the Haus of Taste project case study">
+        <span class="work-gallery__case-link-label">
+          <span>View case study</span>
+          <strong id="work-case-title">Haus of Taste</strong>
+        </span>
+      </a>
+
+      <div id="work-dock-wrap" class="work-gallery__dock-wrap" style="--dock-x: 0px; --dock-y: 0px;">
+        <div id="work-drag-handle" class="work-gallery__drag-handle" role="button" tabindex="0"
+          aria-label="Drag the gallery selector, or use arrow keys to move it">
+          <span></span>
+        </div>
+
+        <nav class="work-gallery__dock" aria-label="Choose a work scene">
+          <button class="work-gallery__thumb is-active" type="button" aria-label="Show Haus of Taste"
+            aria-current="true">
+            <img class="work-gallery__thumb-media" src="../work-gallery/hot-iphone.webp" alt="" draggable="false" />
+          </button>
+
+          <button class="work-gallery__thumb" type="button" aria-label="Show Trace">
+            <video class="work-gallery__thumb-media" poster="../work-gallery/Trace-poster.jpg" muted loop autoplay
+              playsinline preload="metadata" disablepictureinpicture>
+              <source src="../work-gallery/Trace-thumb.webm" type="video/webm" />
+              <source src="../work-gallery/Trace-thumb.mp4" type="video/mp4" />
+            </video>
+          </button>
+
+          <button class="work-gallery__thumb" type="button" aria-label="Show Trinity Energy">
+            <img class="work-gallery__thumb-media" src="../work-gallery/trinity-energy-warehouse.webp" alt=""
+              draggable="false" />
+          </button>
+
+          <button class="work-gallery__thumb" type="button" aria-label="Show Star 919 FM">
+            <video class="work-gallery__thumb-media" poster="../selected-work/Star919fm_logo.png" muted loop autoplay
+              playsinline preload="metadata" disablepictureinpicture>
+              <source src="../work-gallery/star919-thumb.mp4" type="video/mp4" />
+            </video>
+          </button>
+
+          <button class="work-gallery__thumb" type="button" aria-label="Show Bitsync">
+            <video class="work-gallery__thumb-media" poster="../case-studies/Bitsync/budget-device-mockup.webp" muted
+              loop autoplay playsinline preload="metadata" disablepictureinpicture>
+              <source src="../work-gallery/bitsync-thumb.webm" type="video/webm" />
+              <source src="../work-gallery/bitsync-thumb.mp4" type="video/mp4" />
+            </video>
+          </button>
+
+          <!-- Hidden for now: The Joint
+          <button class="work-gallery__thumb" type="button" aria-label="Show The Joint">
+            <img class="work-gallery__thumb-media" src="../selected-work/The_Joint_web_optimized.webp" alt=""
+              draggable="false" />
+          </button>
+          -->
+
+          <button class="work-gallery__thumb" type="button" aria-label="Show Galleon">
+            <img class="work-gallery__thumb-media" src="../selected-work/Galleon.png" alt="" draggable="false" />
+          </button>
+
+          <button class="work-gallery__thumb" type="button" aria-label="Show Tyrebox">
+            <img class="work-gallery__thumb-media" src="../selected-work/Tyrebox.png" alt="" draggable="false" />
+          </button>
+
+          <button class="work-gallery__thumb" type="button" aria-label="Show Shell">
+            <img class="work-gallery__thumb-media" src="../case-studies/shell/shell-thumb-yellow.webp" alt=""
+              draggable="false" />
+          </button>
+
+          <button class="work-gallery__thumb" type="button" aria-label="Show Essops">
+            <img class="work-gallery__thumb-media work-gallery__thumb-media--contain"
+              src="../case-studies/essops/essops-thumb.webp" alt="" draggable="false" />
+          </button>
+
+          <button class="work-gallery__thumb" type="button" aria-label="Show Hi Q">
+            <img class="work-gallery__thumb-media work-gallery__thumb-media--contain work-gallery__thumb-media--hiq"
+              src="../case-studies/hi-q/hiq-thumb.webp" alt="" draggable="false" />
+          </button>
+
+          <button class="work-gallery__thumb" type="button" aria-label="Show Bubbles Plastics">
+            <img class="work-gallery__thumb-media" src="../case-studies/bubbles/bubbles-thumb-red.webp" alt=""
+              draggable="false" />
+          </button>
+
+          <button class="work-gallery__thumb" type="button" aria-label="Show One Piece">
+            <img class="work-gallery__thumb-media" src="../case-studies/one-piece/onepiece-thumb.webp" alt=""
+              draggable="false" />
+          </button>
+
+          <!-- Hidden for now: Nike
+          <button class="work-gallery__thumb" type="button" aria-label="Show Nike">
+            <img class="work-gallery__thumb-media" src="../case-studies/nike/nike-thumb.webp" alt=""
+              draggable="false" />
+          </button>
+          -->
+        </nav>
+      </div>
+    </section>
+
+    <div class="work-gallery__scroll-track" aria-hidden="true">
+      <div class="work-gallery__scroll-step"></div>
+      <div class="work-gallery__scroll-step"></div>
+      <div class="work-gallery__scroll-step"></div>
+      <div class="work-gallery__scroll-step"></div>
+      <div class="work-gallery__scroll-step"></div>
+      <div class="work-gallery__scroll-step"></div>
+      <div class="work-gallery__scroll-step"></div>
+      <div class="work-gallery__scroll-step"></div>
+      <div class="work-gallery__scroll-step"></div>
+      <div class="work-gallery__scroll-step"></div>
+      <div class="work-gallery__scroll-step"></div>
+      <div class="work-gallery__scroll-step"></div>
+    </div>
+  </main>
+</body>
+
+</html>

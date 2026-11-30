@@ -1,0 +1,498 @@
+/* ==========================================================================
+   WORK GALLERY PAGE STYLES
+   Ported from Vision Titans HP src/styles/WorkPage.css
+   ========================================================================== */
+
+html.work-gallery-active,
+body.work-gallery-active {
+  background: #ffffff;
+  overscroll-behavior-y: none;
+}
+
+html.work-gallery-active {
+  scrollbar-width: auto;
+  scroll-snap-type: y mandatory;
+}
+
+html.work-gallery-active.work-gallery-snapping {
+  scroll-snap-type: none;
+}
+
+html.work-gallery-active::-webkit-scrollbar {
+  display: block;
+  width: 15px;
+  height: 0;
+}
+
+html.work-gallery-active::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.62);
+}
+
+html.work-gallery-active::-webkit-scrollbar-thumb {
+  border: 3px solid transparent;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.56);
+  background-clip: content-box;
+}
+
+.work-gallery {
+  position: relative;
+  width: 100%;
+  min-height: calc(var(--scene-count, 6) * 100vh);
+  background: #ffffff;
+  color: #ffffff;
+  isolation: isolate;
+}
+
+.work-gallery__stage {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  width: 100%;
+  height: 100vh;
+  height: 100svh;
+  margin-bottom: -100vh;
+  margin-bottom: -100svh;
+  overflow: hidden;
+  background: #ffffff;
+  cursor: pointer;
+}
+
+.work-gallery__media-stack,
+.work-gallery__title-stack,
+.work-gallery__scene,
+.work-gallery__title {
+  position: absolute;
+  inset: 0;
+}
+
+.work-gallery__media-stack {
+  z-index: 0;
+}
+
+.work-gallery__scene {
+  overflow: hidden;
+  opacity: 0;
+  transform: translate3d(0, 8vh, 0) scale(1.08);
+  pointer-events: none;
+  will-change: opacity, transform;
+}
+
+.work-gallery__scene.is-active {
+  z-index: 1;
+  opacity: 1;
+  transform: scale(1);
+}
+
+.work-gallery__media {
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  object-position: center;
+  background: #ffffff;
+}
+
+.work-gallery__media--contain {
+  object-fit: contain;
+  padding: 12vh 7vw;
+  background: #0f172a;
+}
+
+.work-gallery__media--essops {
+  background: #2c2520;
+}
+
+.work-gallery__essops-logo {
+  position: absolute;
+  top: clamp(92px, 14vh, 140px);
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+  width: min(44vw, 480px);
+  height: auto;
+  pointer-events: none;
+}
+
+.work-gallery__media--hiq {
+  background: linear-gradient(90deg, #ffe502 0%, #ffe502 50%, #015fa7 50%, #015fa7 100%);
+}
+
+.work-gallery__hiq-logo {
+  position: absolute;
+  top: clamp(92px, 13vh, 136px);
+  right: clamp(24px, 5vw, 72px);
+  z-index: 2;
+  width: min(28vw, 320px);
+  height: auto;
+  pointer-events: none;
+}
+
+.work-gallery__haus-hero {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  background-color: #f12608;
+  background-size: cover;
+  background-position: center;
+}
+
+.work-gallery__haus-phone {
+  position: absolute;
+  width: min(400px, 65vw, 47vh);
+  max-width: none;
+  left: 50%;
+  top: 10%;
+  transform: translateX(-50%);
+}
+
+.work-gallery__haus-logo {
+  position: absolute;
+  width: min(448px, 78vw, 44vh);
+  max-width: none;
+  left: 50%;
+  top: 62%;
+  transform: translateX(-50%);
+}
+
+.work-gallery__title-stack {
+  z-index: 2;
+  pointer-events: none;
+}
+
+.work-gallery__title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  color: #ffffff;
+  font-family: var(--font-sans);
+  font-size: 19.6vw;
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  white-space: nowrap;
+  opacity: 0;
+  transform: translate3d(0, 10vh, 0) scale(1.08);
+  will-change: opacity, transform;
+}
+
+.work-gallery__title.is-active {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* Scenes whose artwork already carries the brand name stay free of the
+   oversized overlay wordmark. */
+.work-gallery__title--off {
+  display: none;
+}
+
+.work-gallery__title-logo {
+  width: min(70vw, 900px);
+  max-height: 65vh;
+  object-fit: contain;
+}
+
+
+.work-gallery__title.is-active .work-gallery__title-text--fade {
+  animation: work-title-fade-out 400ms ease 2s forwards;
+}
+
+@keyframes work-title-fade-out {
+  from {
+    opacity: 1;
+  }
+
+  to {
+    opacity: 0;
+  }
+}
+
+.work-gallery__case-link {
+  position: absolute;
+  right: clamp(18px, 3vw, 46px);
+  bottom: clamp(18px, 3vw, 40px);
+  z-index: 3;
+  display: block;
+  cursor: pointer;
+}
+
+.work-gallery__case-link:focus-visible {
+  outline: 3px solid #ffffff;
+  outline-offset: -8px;
+}
+
+.work-gallery__case-link-label {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 1px;
+  padding: 10px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 12px;
+  background: rgba(0, 0, 0, 0.28);
+  color: #ffffff;
+  font-family: var(--font-sans);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  transform: translateY(4px);
+  transition:
+    transform var(--speed-fast) var(--ease-expo),
+    background-color var(--speed-fast) var(--ease-expo),
+    border-color var(--speed-fast) var(--ease-expo);
+}
+
+.work-gallery__case-link-label>span {
+  font-size: 0.62rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  opacity: 0.72;
+}
+
+.work-gallery__case-link-label strong {
+  font-size: 0.88rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+
+.work-gallery__case-link:hover .work-gallery__case-link-label,
+.work-gallery__case-link:focus-visible .work-gallery__case-link-label {
+  border-color: rgba(255, 255, 255, 0.55);
+  background: rgba(0, 0, 0, 0.46);
+  transform: translateY(0);
+}
+
+.work-gallery__dock-wrap {
+  --dock-x: 0px;
+  --dock-y: 0px;
+  --dock-progress: 0;
+  position: absolute;
+  bottom: clamp(18px, 3vw, 40px);
+  left: 50%;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  width: auto;
+  max-width: calc(100vw - clamp(340px, 30vw, 440px));
+  transform: translate3d(calc(-50% + var(--dock-x)), var(--dock-y), 0);
+  user-select: none;
+  touch-action: none;
+}
+
+.work-gallery__drag-handle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 6px;
+  cursor: grab;
+  touch-action: none;
+}
+
+.work-gallery__drag-handle span {
+  display: block;
+  width: 26px;
+  height: 4px;
+  border-radius: 2px;
+  background: rgba(255, 255, 255, 0.66);
+}
+
+.work-gallery__dock-wrap.is-dragging .work-gallery__drag-handle {
+  cursor: grabbing;
+}
+
+.work-gallery__drag-handle:focus-visible {
+  outline: 2px solid #ffffff;
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+.work-gallery__dock {
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+  width: max-content;
+  max-width: 100%;
+  height: 68px;
+  padding: 10px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.work-gallery__dock::-webkit-scrollbar {
+  display: none;
+}
+
+.work-gallery__dock-indicator {
+  position: absolute;
+  top: 5px;
+  left: 5px;
+  z-index: 2;
+  width: 58px;
+  height: 58px;
+  border: 2px solid rgba(255, 255, 255, 0.94);
+  border-radius: 14px;
+  pointer-events: none;
+  transform: translate3d(0, 0, 0);
+  will-change: transform;
+}
+
+.work-gallery__thumb {
+  position: relative;
+  flex: 0 0 48px;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  overflow: visible;
+  cursor: pointer;
+  isolation: isolate;
+}
+
+.work-gallery__thumb::after {
+  content: '';
+  position: absolute;
+  inset: -5px;
+  z-index: 2;
+  border: 2px solid rgba(255, 255, 255, 0.94);
+  border-radius: 14px;
+  opacity: 0;
+  transform: scale(0.92);
+  transition:
+    opacity 220ms ease,
+    transform 260ms cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+}
+
+.work-gallery__dock.has-indicator .work-gallery__thumb.is-active::after {
+  opacity: 0;
+}
+
+.work-gallery__thumb.is-active::after {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.work-gallery__thumb:focus-visible {
+  outline: none;
+}
+
+.work-gallery__thumb:focus-visible::after {
+  opacity: 1;
+  transform: scale(1);
+  border-color: #ffffff;
+}
+
+.work-gallery__thumb-media {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  border-radius: 8px;
+  object-fit: cover;
+  object-position: center;
+  background: #ffffff;
+  overflow: hidden;
+}
+
+.work-gallery__thumb[aria-label="Show Haus of Taste"] .work-gallery__thumb-media {
+  object-fit: contain;
+  padding: 3px;
+  background: #f4510b;
+}
+
+.work-gallery__thumb-media--contain {
+  object-fit: contain;
+  padding: 5px;
+  background: #ffffff;
+}
+
+/* Brand-coloured logo tiles */
+.work-gallery__thumb-media--hiq {
+  background: #014cb7;
+}
+
+
+.work-gallery__scroll-track {
+  position: relative;
+  z-index: 0;
+  width: 1px;
+  height: calc(var(--scene-count, 6) * 100vh);
+  height: calc(var(--scene-count, 6) * 100svh);
+  pointer-events: none;
+}
+
+.work-gallery__scroll-step {
+  width: 1px;
+  height: 100vh;
+  height: 100svh;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+}
+
+.work-gallery-active .nav-wrapper .nav-link__title,
+.work-gallery-active .nav-wrapper.is-top .nav-link__title {
+  color: rgba(255, 255, 255, 0.9);
+  text-shadow: 0 1px 12px rgba(0, 0, 0, 0.32);
+}
+
+.work-gallery-active .nav-wrapper .nav-link[aria-current='page'] .nav-link__title {
+  color: #ffffff;
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+
+@media (max-width: 700px) {
+  .work-gallery__title {
+    font-size: 19.2vw;
+    letter-spacing: -0.045em;
+  }
+
+  .work-gallery__dock-wrap {
+    left: 50%;
+    bottom: 84px;
+    max-width: calc(100vw - 28px);
+    transform: translate3d(calc(-50% + var(--dock-x)), var(--dock-y), 0) scale(0.9);
+    transform-origin: bottom center;
+  }
+
+  .work-gallery__case-link-label {
+    padding: 8px 11px;
+  }
+}
+
+@media (max-height: 650px) {
+  .work-gallery__dock-wrap {
+    bottom: 14px;
+    transform: translate3d(calc(-50% + var(--dock-x)), var(--dock-y), 0) scale(0.88);
+    transform-origin: bottom center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .work-gallery__title.is-active .work-gallery__title-text--fade {
+    animation-duration: 1ms;
+  }
+
+  .work-gallery__scene,
+  .work-gallery__title,
+  .work-gallery__thumb::after {
+    transition-duration: 1ms;
+  }
+}
