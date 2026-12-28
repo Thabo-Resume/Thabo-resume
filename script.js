@@ -57,9 +57,49 @@
     }
   }
 
-  window.addEventListener('resize', updateScrollState);
+  // Keep every hero headline sized to fit its column so right-aligned lines
+  // never get clipped by the reveal mask (including with enlarged text).
+  function fitHeroTitles() {
+    document.querySelectorAll('.shape-title').forEach(title => {
+      const mask = title.closest('.shape-title-mask');
+      if (!mask) return;
+      title.style.fontSize = '';
+      const available = mask.clientWidth;
+      if (!available) return;
+      // Measure every intended line unwrapped so a single long word can never
+      // overflow the right-aligned mask (where it would be clipped to its last
+      // letters) when text is scaled up.
+      title.style.whiteSpace = 'nowrap';
+      const range = document.createRange();
+      const walker = document.createTreeWalker(title, NodeFilter.SHOW_TEXT);
+      let widest = 0;
+      let node;
+      while ((node = walker.nextNode())) {
+        if (!node.textContent.trim()) continue;
+        range.selectNodeContents(node);
+        for (const rect of range.getClientRects()) {
+          if (rect.width > widest) widest = rect.width;
+        }
+      }
+      title.style.whiteSpace = '';
+      const base = parseFloat(getComputedStyle(title).fontSize);
+      if (widest > available && widest > 0) {
+        const fitted = Math.floor((base * available) / widest * 100) / 100;
+        title.style.fontSize = fitted + 'px';
+      }
+    });
+  }
+
+  window.addEventListener('resize', () => {
+    updateScrollState();
+    fitHeroTitles();
+  });
   window.addEventListener('scroll', updateScrollState, { passive: true });
   updateScrollState();
+  fitHeroTitles();
+  if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(fitHeroTitles);
+  }
 
   // 2. Interactive Shape Reveal Lens (Red Graphic Designer -> Blue UX/UI Designer)
   if (hero && lens) {
@@ -276,7 +316,7 @@
   }
   const cta = document.createElement('div');
   cta.className = 'cv-cta';
-  cta.innerHTML = '<a href="#contact">Discuss your project</a><a href="work/">View my work</a>';
+  cta.innerHTML = '<a class="cv-cta-primary" href="#contact">Discuss your project</a><a class="cv-cta-secondary" href="work/">View my work</a><a class="cv-cta-sound" href="https://thabozvision.framer.website/" target="_blank" rel="noopener noreferrer">Sound Portfolio</a>';
   stage.append(cta);
   const pin = document.createElement('div');
   pin.className = 'cv-pin';
