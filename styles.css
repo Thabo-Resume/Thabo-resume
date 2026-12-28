@@ -566,6 +566,12 @@ body.footer-in-view .nav-top button {
   color: var(--fg);
 }
 
+.about-copy-group {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
 /* =========================================================
    Dividers (1px subtle base + 3px animated bright progress)
    ========================================================= */
@@ -742,6 +748,27 @@ body.footer-in-view .nav-top button {
 /* =========================================================
    04 Skills (Animated Bars + Animated Counters)
    ========================================================= */
+.skills-groups {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.skill-group {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.skill-group-title {
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 1.2em;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
 .skills-list {
   display: flex;
   flex-direction: column;
@@ -750,7 +777,7 @@ body.footer-in-view .nav-top button {
 
 .skill-row {
   display: grid;
-  grid-template-columns: minmax(110px, 1.15fr) 1.5fr 36px;
+  grid-template-columns: minmax(110px, 1.15fr) 1.2fr 36px;
   align-items: center;
   gap: 16px;
 }
@@ -760,7 +787,8 @@ body.footer-in-view .nav-top button {
   font-weight: 500;
   line-height: 1.2em;
   letter-spacing: -0.02em;
-  color: var(--muted);
+  color: var(--fg);
+  text-shadow: 0 1px 10px rgba(0, 0, 0, 0.65), 0 0 2px rgba(0, 0, 0, 0.55);
 }
 
 .skill-track {
@@ -782,12 +810,13 @@ body.footer-in-view .nav-top button {
 
 .skill-pct {
   font-size: 16px;
-  font-weight: 500;
+  font-weight: 600;
   line-height: 1em;
   letter-spacing: -0.02em;
-  color: var(--muted);
+  color: var(--fg);
   text-align: right;
   font-variant-numeric: tabular-nums;
+  text-shadow: 0 1px 10px rgba(0, 0, 0, 0.65), 0 0 2px rgba(0, 0, 0, 0.55);
 }
 
 /* =========================================================
@@ -805,6 +834,116 @@ body.footer-in-view .nav-top button {
   font-weight: 500;
   line-height: 1.4em;
   color: var(--muted);
+}
+
+.tools-groups {
+  gap: 40px;
+}
+
+.tool-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.tool-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  padding: 9px 12px 9px 10px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.055);
+}
+
+.tool-icon {
+  flex: 0 0 34px;
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border-radius: 9px;
+  background: rgba(0, 0, 0, 0.35);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #fff;
+  overflow: hidden;
+}
+
+.tool-icon img {
+  display: block;
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+  filter: grayscale(1) brightness(0) invert(1);
+}
+
+.tool-icon--mono {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.tool-icon--glyph svg {
+  width: 19px;
+  height: 19px;
+}
+
+.tool-name {
+  min-width: 0;
+  font-size: 13.5px;
+  font-weight: 500;
+  line-height: 1.25em;
+  letter-spacing: -0.01em;
+  color: #ececec;
+}
+
+.cv-inline-links {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.cv-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  width: fit-content;
+  max-width: 100%;
+  padding: 11px 16px;
+  border: 1px solid rgba(255, 255, 255, 0.26);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.06);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.25em;
+  letter-spacing: -0.01em;
+  color: var(--fg);
+  transition: background-color 0.3s var(--ease-expo), border-color 0.3s var(--ease-expo),
+    color 0.3s var(--ease-expo), transform 0.3s var(--ease-expo);
+}
+
+.cv-button:hover,
+.cv-button:focus-visible {
+  background: #ffffff;
+  border-color: #ffffff;
+  color: #000000;
+  transform: translateY(-2px);
+}
+
+.cv-button-icon {
+  flex: 0 0 auto;
+  width: 15px;
+  height: 15px;
+  transition: transform 0.3s var(--ease-expo);
+}
+
+.cv-button:hover .cv-button-icon,
+.cv-button:focus-visible .cv-button-icon {
+  transform: translateY(2px);
 }
 
 /* =========================================================
@@ -888,8 +1027,21 @@ body.footer-in-view .nav-top button {
 }
 
 .logo-strip__item[data-logo="haus"] { --strip-scale: 1.12; }
+.logo-strip__item[data-logo="trace"] { --strip-scale: 1.28; }
+.logo-strip__item[data-logo="5fm"] { --strip-scale: 1.42; }
+.logo-strip__item[data-logo="star-919"] { --strip-scale: 1.28; }
 .logo-strip__item[data-logo="trinity"] { --strip-scale: 1.28; }
+.logo-strip__item[data-logo="shell"] { --strip-scale: 1.2; }
+.logo-strip__item[data-logo="dunlop"] { --strip-scale: 1.12; }
+.logo-strip__item[data-logo="hi-q"] { --strip-scale: 1.28; }
+.logo-strip__item[data-logo="tyrebox"] { --strip-scale: 1.1; }
 .logo-strip__item[data-logo="bitsync"] { --strip-scale: 0.98; }
+.logo-strip__item[data-logo="essops-home"] { --strip-scale: 1.14; }
+.logo-strip__item[data-logo="bubbles-plastics"] { --strip-scale: 1.08; }
+.logo-strip__item[data-logo="curtain-blind-workshop"] { --strip-scale: 0.96; }
+.logo-strip__item[data-logo="galleon-pharmacy"] { --strip-scale: 1.04; }
+.logo-strip__item[data-logo="i22-digital"] { --strip-scale: 1.04; }
+.logo-strip__item[data-logo="caj"] { --strip-scale: 0.92; }
 .logo-strip__item[data-logo="staticmob"] { --strip-scale: 1.16; }
 
 @keyframes logo-strip-scroll {
@@ -994,7 +1146,8 @@ body.footer-in-view .nav-top button {
   font: 500 14px/1.35 var(--sans);
 }
 
-.footer-links a {
+.footer-links a,
+.footer-links button {
   display: inline-flex;
   align-items: center;
   gap: 6px;
@@ -1003,7 +1156,9 @@ body.footer-in-view .nav-top button {
 }
 
 .footer-links a:hover,
-.footer-links a:focus-visible {
+.footer-links a:focus-visible,
+.footer-links button:hover,
+.footer-links button:focus-visible {
   color: #ffffff;
 }
 
@@ -1027,6 +1182,206 @@ body.footer-in-view .nav-top button {
 
 .footer-visit p {
   margin: 0;
+}
+
+/* CV download options (dialog) */
+.cv-options {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.cv-option {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 18px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.045);
+  color: #fff;
+  transition: background-color 0.3s var(--ease-expo), border-color 0.3s var(--ease-expo), transform 0.3s var(--ease-expo);
+}
+
+.cv-option:hover,
+.cv-option:focus-visible {
+  background: rgba(255, 255, 255, 0.09);
+  border-color: rgba(255, 255, 255, 0.4);
+  transform: translateY(-2px);
+}
+
+.cv-option-icon {
+  flex: 0 0 42px;
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border-radius: 11px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(0, 0, 0, 0.28);
+  color: #fff;
+}
+
+.cv-option-icon svg {
+  width: 20px;
+  height: 20px;
+}
+
+.cv-option-body {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  flex: 1;
+  min-width: 0;
+}
+
+.cv-option-label {
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 1.2em;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #bdbdbd;
+}
+
+.cv-option-title {
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.25em;
+  letter-spacing: -0.02em;
+  color: #fff;
+}
+
+.cv-option-meta {
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.3em;
+  letter-spacing: 0.02em;
+  color: #bdbdbd;
+}
+
+.cv-option-action {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #ffb38f;
+}
+
+.cv-option-action svg {
+  width: 17px;
+  height: 17px;
+  transition: transform 0.3s var(--ease-expo);
+}
+
+.cv-option:hover .cv-option-action svg,
+.cv-option:focus-visible .cv-option-action svg {
+  transform: translateY(2px);
+}
+
+.cv-dialog {
+  width: min(680px, calc(100vw - 32px));
+  max-height: calc(100dvh - 32px);
+  margin: auto;
+  padding: 0;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  border-radius: 20px;
+  background: #a8010b;
+  color: #fff;
+  box-shadow: 0 32px 100px rgba(0, 0, 0, 0.65);
+  overflow: auto;
+}
+
+.cv-dialog::backdrop {
+  background: rgba(0, 0, 0, 0.74);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+}
+
+.cv-dialog[open] {
+  animation: cv-dialog-in 0.32s var(--ease-expo);
+}
+
+@keyframes cv-dialog-in {
+  from { opacity: 0; transform: translateY(16px) scale(0.98); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.cv-dialog-inner {
+  padding: clamp(24px, 4vw, 40px);
+}
+
+.cv-dialog-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.cv-dialog-kicker {
+  margin-bottom: 8px;
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 1.2em;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.74);
+}
+
+.cv-dialog-title {
+  font-size: clamp(26px, 4vw, 40px);
+  font-weight: 800;
+  line-height: 0.98em;
+  letter-spacing: -0.05em;
+  text-transform: uppercase;
+  color: #fff;
+}
+
+.cv-dialog-copy {
+  margin-top: 10px;
+  max-width: 36ch;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.4em;
+  letter-spacing: -0.01em;
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.cv-dialog-close {
+  flex: 0 0 auto;
+  color: #fff;
+}
+
+.cv-dialog .cv-option {
+  background: rgba(255, 255, 255, 0.09);
+  border-color: rgba(255, 255, 255, 0.24);
+}
+
+.cv-dialog .cv-option:hover,
+.cv-dialog .cv-option:focus-visible {
+  background: rgba(255, 255, 255, 0.16);
+  border-color: rgba(255, 255, 255, 0.55);
+}
+
+.cv-dialog .cv-option-icon {
+  border-color: rgba(255, 255, 255, 0.28);
+  background: rgba(0, 0, 0, 0.2);
+  color: #fff;
+}
+
+.cv-dialog .cv-option-label,
+.cv-dialog .cv-option-meta {
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.cv-dialog .cv-option-action {
+  color: #ffd9c7;
 }
 
 /* HalftoneWordmarkFooter (exact canvas implementation) */
@@ -1257,6 +1612,44 @@ body.footer-in-view .nav-top button {
     flex-wrap: wrap;
     gap: 8px 16px;
     font-size: 12px;
+  }
+}
+
+@media (max-width: 600px) {
+  .tool-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .tool-item {
+    gap: 10px;
+    padding: 8px 10px 8px 8px;
+  }
+
+  .tool-name {
+    font-size: 12.5px;
+  }
+
+  .cv-dialog-head {
+    flex-direction: column-reverse;
+    gap: 12px;
+  }
+
+  .cv-dialog-close {
+    align-self: flex-end;
+  }
+
+  .cv-dialog .cv-option {
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 14px;
+  }
+
+  .cv-dialog .cv-option-body {
+    flex: 1 1 calc(100% - 70px);
+  }
+
+  .cv-dialog .cv-option-action {
+    margin-left: 54px;
   }
 }
 

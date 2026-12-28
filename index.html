@@ -4,16 +4,16 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Thabo Dlamini — Senior Graphic, UX/UI &amp; Digital Product Designer</title>
+  <title>Thabo Dlamini — Senior Graphic &amp; Digital Designer / Music Composer &amp; Sound Designer</title>
   <meta name="description"
-    content="Master CV and digital profile of Thabo Dlamini — Senior Graphic, Digital &amp; UX/UI Product Designer based in Johannesburg, South Africa." />
+    content="Digital CV and portfolio of Thabo Dlamini — Senior Graphic, Digital &amp; UX/UI Product Designer and Music Composer &amp; Sound Designer based in Johannesburg, South Africa." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
     href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@800&family=Inter:wght@400;500;600;700;800;900&display=swap"
     rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=21" />
-  <script src="script.js?v=21" defer></script>
+  <link rel="stylesheet" href="styles.css?v=35" />
+  <script src="script.js?v=35" defer></script>
 </head>
 
 <body>
@@ -26,7 +26,8 @@
 
   <!-- Fixed Top Navigation -->
   <header class="nav-top">
-    <a href="#hero" class="u-link nav-brand">CV / Resume</a>
+    <button type="button" class="u-link nav-brand" data-cv-open aria-haspopup="dialog"
+      aria-controls="cv-dialog">CV / Resume</button>
     <div class="nav-spacer" aria-hidden="true"></div>
     <a href="work/" class="u-link nav-portfolio">Portfolio</a>
     <a href="#contact" class="u-link nav-contact">Contact Me</a>
@@ -39,8 +40,8 @@
     <div class="nav-bottom-spacer" aria-hidden="true"></div>
     <div class="nav-bottom-actions">
       <a href="#about" id="scroll-toggle" class="u-link">Scroll Down</a>
-      <a href="cv/thabo-dlamini-master-cv.pdf" download="Thabo-Dlamini-Master-CV.pdf" class="u-link">Download
-        Profile</a>
+      <button type="button" class="u-link" data-cv-open aria-haspopup="dialog"
+        aria-controls="cv-dialog">Download Profile</button>
     </div>
   </div>
 
@@ -60,8 +61,8 @@
       </nav>
       <div class="menu-secondary-links">
         <a href="#contact" class="u-link">Contact Me</a>
-        <a href="cv/thabo-dlamini-master-cv.pdf" download="Thabo-Dlamini-Master-CV.pdf" class="u-link">Download
-          Profile</a>
+        <button type="button" class="u-link" data-cv-open aria-haspopup="dialog"
+          aria-controls="cv-dialog">Download Profile</button>
       </div>
     </div>
   </div>
@@ -71,7 +72,7 @@
     <!-- Interactive Shape Reveal Hero (Red Graphic Designer -> Cursor Reveals Blue UX/UI Designer) -->
     <div id="hero" class="hero-track">
       <section class="shape-hero" role="region"
-        aria-label="Scroll down, move your cursor, or use the arrow keys to reveal Founder &amp; Sound Designer."
+        aria-label="Scroll down, move your cursor, or use the arrow keys to reveal Music Composer &amp; Sound Designer."
         tabindex="0">
         <div class="shape-layer">
           <img src="assets/Touhx-Photoshoot-01.png" alt="" draggable="false" fetchpriority="high" />
@@ -102,7 +103,7 @@
               </ul>
             </div>
             <div class="shape-title-mask">
-              <div class="shape-title">Founder<br />&amp; Sound<br /><span class="is-red">Designer</span></div>
+              <div class="shape-title">Music<br />Composer<br />&amp; Sound<br /><span class="is-red">Designer</span></div>
             </div>
             <p class="shape-hint">Scroll to explore</p>
           </div>
@@ -126,13 +127,23 @@
               <h2 class="sec-title">About</h2>
             </div>
             <div class="section-details">
-              <p class="about-copy">
-                Multidisciplinary Senior Graphic, Digital &amp; UX/UI Product Designer in Johannesburg with 7+ years of
-                experience crafting visual identities, marketing campaigns, and user-centred digital products. Holding a
-                Certificate in UX Design from the University of Cape Town, I bridge strong visual systems with
-                information architecture, user flows, wireframing, and interactive Figma prototyping—currently leading
-                product design and development direction at Haus of Taste.
-              </p>
+              <div class="about-copy-group">
+                <p class="about-copy">
+                  I&rsquo;m a multidisciplinary creative with over 7 years of experience across graphic design, digital
+                  experiences, branding and visual communication, alongside a passion for music composition and sound
+                  design.
+                </p>
+                <p class="about-copy">
+                  My work spans visual identity development, digital product design, UX/UI and original audio for
+                  broadcast, campaigns and digital media. I enjoy translating ideas and business objectives into
+                  meaningful creative experiences, whether through visual design, digital products or sound.
+                </p>
+                <p class="about-copy">
+                  With a background in Marketing Management and formal training in UX Design, I bring together creative
+                  thinking, technical understanding and a strong appreciation for how people interact with brands,
+                  products and media.
+                </p>
+              </div>
             </div>
           </div>
         </div>
@@ -150,6 +161,19 @@
               <h2 class="sec-title">Experience</h2>
             </div>
             <div class="section-details">
+              <article class="entry">
+                <p class="entry-meta">Vision Titans &bull; Jan 2026&mdash;Present</p>
+                <h3 class="entry-title">Independent Composer &amp; Sound Designer</h3>
+                <p class="entry-desc">
+                  Compose and produce original music for broadcast, campaigns and digital media.
+                </p>
+                <ul class="entry-bullets">
+                  <li>Develop sound identities and audio concepts aligned with creative briefs.</li>
+                  <li>Handle music composition, audio production, editing and final delivery.</li>
+                  <li>Contribute to promotional audio and broadcast-related projects.</li>
+                </ul>
+              </article>
+
               <article class="entry">
                 <p class="entry-meta">Haus of Taste &bull; Independent Product Venture &bull; Jan 2025&mdash;Present</p>
                 <h3 class="entry-title">Lead UX/UI Designer &amp; Founder</h3>
@@ -280,48 +304,105 @@
               <p class="sec-num">04</p>
               <h2 class="sec-title">Skills</h2>
             </div>
-            <div class="skills-list">
-              <div class="skill-row" data-value="94">
-                <p class="skill-name">UX / UI &amp; Product</p>
-                <div class="skill-track">
-                  <div class="skill-fill"></div>
+            <div class="skills-groups">
+              <div class="skill-group">
+                <p class="skill-group-title">Graphic &amp; Digital Design</p>
+                <div class="skills-list">
+                  <div class="skill-row" data-value="89">
+                    <p class="skill-name">UX / UI &amp; Product</p>
+                    <div class="skill-track">
+                      <div class="skill-fill"></div>
+                    </div>
+                    <span class="skill-pct">0</span>
+                  </div>
+                  <div class="skill-row" data-value="85">
+                    <p class="skill-name">Brand Identity</p>
+                    <div class="skill-track">
+                      <div class="skill-fill"></div>
+                    </div>
+                    <span class="skill-pct">0</span>
+                  </div>
+                  <div class="skill-row" data-value="92">
+                    <p class="skill-name">Graphic &amp; Print</p>
+                    <div class="skill-track">
+                      <div class="skill-fill"></div>
+                    </div>
+                    <span class="skill-pct">0</span>
+                  </div>
+                  <div class="skill-row" data-value="80">
+                    <p class="skill-name">Creative Direction</p>
+                    <div class="skill-track">
+                      <div class="skill-fill"></div>
+                    </div>
+                    <span class="skill-pct">0</span>
+                  </div>
                 </div>
-                <span class="skill-pct">0</span>
               </div>
-              <div class="skill-row" data-value="95">
-                <p class="skill-name">Brand Identity</p>
-                <div class="skill-track">
-                  <div class="skill-fill"></div>
+              <div class="skill-group">
+                <p class="skill-group-title">Music &amp; Audio</p>
+                <div class="skills-list">
+                  <div class="skill-row" data-value="75">
+                    <p class="skill-name">Music Composition</p>
+                    <div class="skill-track">
+                      <div class="skill-fill"></div>
+                    </div>
+                    <span class="skill-pct">0</span>
+                  </div>
+                  <div class="skill-row" data-value="80">
+                    <p class="skill-name">Music Production</p>
+                    <div class="skill-track">
+                      <div class="skill-fill"></div>
+                    </div>
+                    <span class="skill-pct">0</span>
+                  </div>
+                  <div class="skill-row" data-value="78">
+                    <p class="skill-name">Sound Design</p>
+                    <div class="skill-track">
+                      <div class="skill-fill"></div>
+                    </div>
+                    <span class="skill-pct">0</span>
+                  </div>
+                  <div class="skill-row" data-value="70">
+                    <p class="skill-name">Sonic Branding &amp; Audio Identity</p>
+                    <div class="skill-track">
+                      <div class="skill-fill"></div>
+                    </div>
+                    <span class="skill-pct">0</span>
+                  </div>
+                  <div class="skill-row" data-value="65">
+                    <p class="skill-name">Music Selection &amp; Programming</p>
+                    <div class="skill-track">
+                      <div class="skill-fill"></div>
+                    </div>
+                    <span class="skill-pct">0</span>
+                  </div>
                 </div>
-                <span class="skill-pct">0</span>
               </div>
-              <div class="skill-row" data-value="94">
-                <p class="skill-name">Figma</p>
-                <div class="skill-track">
-                  <div class="skill-fill"></div>
+              <div class="skill-group">
+                <p class="skill-group-title">AI &amp; Creative Technology</p>
+                <div class="skills-list">
+                  <div class="skill-row" data-value="90">
+                    <p class="skill-name">Prompt Engineering</p>
+                    <div class="skill-track">
+                      <div class="skill-fill"></div>
+                    </div>
+                    <span class="skill-pct">0</span>
+                  </div>
+                  <div class="skill-row" data-value="88">
+                    <p class="skill-name">Coding &amp; Development</p>
+                    <div class="skill-track">
+                      <div class="skill-fill"></div>
+                    </div>
+                    <span class="skill-pct">0</span>
+                  </div>
+                  <div class="skill-row" data-value="86">
+                    <p class="skill-name">Creative Workflow Optimisation</p>
+                    <div class="skill-track">
+                      <div class="skill-fill"></div>
+                    </div>
+                    <span class="skill-pct">0</span>
+                  </div>
                 </div>
-                <span class="skill-pct">0</span>
-              </div>
-              <div class="skill-row" data-value="92">
-                <p class="skill-name">Graphic &amp; Print</p>
-                <div class="skill-track">
-                  <div class="skill-fill"></div>
-                </div>
-                <span class="skill-pct">0</span>
-              </div>
-              <div class="skill-row" data-value="90">
-                <p class="skill-name">Creative Direction</p>
-                <div class="skill-track">
-                  <div class="skill-fill"></div>
-                </div>
-                <span class="skill-pct">0</span>
-              </div>
-              <div class="skill-row" data-value="88">
-                <p class="skill-name">Framer &amp; Webflow</p>
-                <div class="skill-track">
-                  <div class="skill-fill"></div>
-                </div>
-                <span class="skill-pct">0</span>
               </div>
             </div>
           </div>
@@ -360,6 +441,15 @@
                   Design &bull; Visual Storytelling &bull; Stakeholder Collaboration
                 </p>
               </article>
+              <article class="entry">
+                <p class="entry-meta">Discipline 03 &bull; Music &amp; Audio</p>
+                <h3 class="entry-title">Music Composition &amp; Sound Design</h3>
+                <p class="entry-desc">
+                  Music Composition &bull; Music Production &bull; Sound Design &bull; Sonic Branding &amp; Audio
+                  Identity &bull; Audio Editing &amp; Processing &bull; Music Selection &amp; Programming &bull;
+                  Broadcast Audio Production &bull; Voice-over Recording &bull; Audio Storytelling
+                </p>
+              </article>
             </div>
           </div>
         </div>
@@ -377,22 +467,100 @@
               <p class="sec-num">06</p>
               <h2 class="sec-title">Tools</h2>
             </div>
-            <div class="section-details section-details--compact">
-              <article class="entry">
-                <p class="entry-meta">Product &amp; Interface Design</p>
-                <h3 class="entry-title">Figma &amp; Adobe XD</h3>
+            <div class="section-details section-details--compact tools-groups">
+              <article class="entry tool-group">
+                <p class="entry-meta">Design &amp; Digital Tools</p>
+                <h3 class="entry-title">Design &amp; Creative Software</h3>
+                <ul class="tool-grid" aria-label="Design and digital software">
+                  <li class="tool-item">
+                    <span class="tool-icon"><img src="assets/tools/figma.svg" alt="" loading="lazy" /></span>
+                    <span class="tool-name">Figma</span>
+                  </li>
+                  <li class="tool-item">
+                    <span class="tool-icon"><img src="assets/tools/adobe-xd.svg" alt="" loading="lazy" /></span>
+                    <span class="tool-name">Adobe XD</span>
+                  </li>
+                  <li class="tool-item">
+                    <span class="tool-icon"><img src="assets/tools/photoshop.svg" alt="" loading="lazy" /></span>
+                    <span class="tool-name">Photoshop</span>
+                  </li>
+                  <li class="tool-item">
+                    <span class="tool-icon"><img src="assets/tools/illustrator.svg" alt="" loading="lazy" /></span>
+                    <span class="tool-name">Illustrator</span>
+                  </li>
+                  <li class="tool-item">
+                    <span class="tool-icon"><img src="assets/tools/indesign.svg" alt="" loading="lazy" /></span>
+                    <span class="tool-name">InDesign</span>
+                  </li>
+                  <li class="tool-item">
+                    <span class="tool-icon"><img src="assets/tools/after-effects.svg" alt="" loading="lazy" /></span>
+                    <span class="tool-name">After Effects</span>
+                  </li>
+                  <li class="tool-item">
+                    <span class="tool-icon"><img src="assets/tools/premiere-pro.svg" alt="" loading="lazy" /></span>
+                    <span class="tool-name">Premiere Pro</span>
+                  </li>
+                  <li class="tool-item">
+                    <span class="tool-icon"><img src="assets/tools/framer.svg" alt="" loading="lazy" /></span>
+                    <span class="tool-name">Framer</span>
+                  </li>
+                  <li class="tool-item">
+                    <span class="tool-icon"><img src="assets/tools/webflow.svg" alt="" loading="lazy" /></span>
+                    <span class="tool-name">Webflow</span>
+                  </li>
+                  <li class="tool-item">
+                    <span class="tool-icon"><img src="assets/tools/visual-studio-code.svg" alt="" loading="lazy" /></span>
+                    <span class="tool-name">Visual Studio Code</span>
+                  </li>
+                  <li class="tool-item">
+                    <span class="tool-icon"><img src="assets/tools/davinci-resolve.svg" alt="" loading="lazy" /></span>
+                    <span class="tool-name">DaVinci Resolve</span>
+                  </li>
+                  <li class="tool-item">
+                    <span class="tool-icon tool-icon--glyph" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3Z" />
+                        <path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8L19 16Z" />
+                      </svg>
+                    </span>
+                    <span class="tool-name">AI-Assisted Creative Tools</span>
+                  </li>
+                </ul>
               </article>
-              <article class="entry">
-                <p class="entry-meta">Design &amp; Creative Suite</p>
-                <h3 class="entry-title">Photoshop, Illustrator, InDesign, After Effects &amp; Premiere Pro</h3>
-              </article>
-              <article class="entry">
-                <p class="entry-meta">Web &amp; Digital</p>
-                <h3 class="entry-title">Framer, Webflow &amp; Visual Studio Code</h3>
-              </article>
-              <article class="entry">
-                <p class="entry-meta">Additional Tools</p>
-                <h3 class="entry-title">DaVinci Resolve &amp; AI-Assisted Creative Tools</h3>
+              <article class="entry tool-group">
+                <p class="entry-meta">Music Production &amp; Audio Tools</p>
+                <h3 class="entry-title">Music Production &amp; Audio Software</h3>
+                <ul class="tool-grid" aria-label="Music production and audio software">
+                  <li class="tool-item">
+                    <span class="tool-icon"><img src="assets/tools/fl-studio.png" alt="" loading="lazy" /></span>
+                    <span class="tool-name">FL Studio</span>
+                  </li>
+                  <li class="tool-item">
+                    <span class="tool-icon tool-icon--mono" aria-hidden="true">LP</span>
+                    <span class="tool-name">Logic Pro</span>
+                  </li>
+                  <li class="tool-item">
+                    <span class="tool-icon"><img src="assets/tools/ableton-live.svg" alt="" loading="lazy" /></span>
+                    <span class="tool-name">Ableton Live</span>
+                  </li>
+                  <li class="tool-item">
+                    <span class="tool-icon"><img src="assets/tools/reason.svg" alt="" loading="lazy" /></span>
+                    <span class="tool-name">Reason</span>
+                  </li>
+                  <li class="tool-item">
+                    <span class="tool-icon"><img src="assets/tools/cubase.svg" alt="" loading="lazy" /></span>
+                    <span class="tool-name">Cubase</span>
+                  </li>
+                  <li class="tool-item">
+                    <span class="tool-icon"><img src="assets/tools/pro-tools.svg" alt="" loading="lazy" /></span>
+                    <span class="tool-name">Pro Tools</span>
+                  </li>
+                  <li class="tool-item">
+                    <span class="tool-icon"><img src="assets/tools/audacity.svg" alt="" loading="lazy" /></span>
+                    <span class="tool-name">Audacity</span>
+                  </li>
+                </ul>
               </article>
             </div>
           </div>
@@ -425,11 +593,27 @@
                 </h3>
               </article>
               <article class="entry">
-                <p class="entry-meta">Master Resume &bull; PDF Document</p>
-                <h3 class="entry-title">
-                  <a href="cv/thabo-dlamini-master-cv.pdf" download="Thabo-Dlamini-Master-CV.pdf"
-                    class="u-link u-link--lg">Thabo Dlamini &mdash; Master CV</a>
-                </h3>
+                <p class="entry-meta">CV / Resume &bull; PDF Documents</p>
+                <div class="cv-inline-links">
+                  <a href="CV-Downloads/Thabo-Dlamini-Senior-Graphic-Digital-Designer-CV.pdf"
+                    download="Thabo-Dlamini-Senior-Graphic-Digital-Designer-CV.pdf" type="application/pdf"
+                    class="cv-button">
+                    <span>Senior Graphic &amp; Digital Designer CV</span>
+                    <svg class="cv-button-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                      stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M12 4v12m0 0 5-5m-5 5-5-5M5 20h14" />
+                    </svg>
+                  </a>
+                  <a href="CV-Downloads/Thabo-Dlamini-Music-Composer-Sound-Designer-CV.pdf"
+                    download="Thabo-Dlamini-Music-Composer-Sound-Designer-CV.pdf" type="application/pdf"
+                    class="cv-button">
+                    <span>Music Composer &amp; Sound Designer CV</span>
+                    <svg class="cv-button-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                      stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M12 4v12m0 0 5-5m-5 5-5-5M5 20h14" />
+                    </svg>
+                  </a>
+                </div>
               </article>
             </div>
           </div>
@@ -467,8 +651,6 @@
                   <a href="https://www.linkedin.com/in/thabo-dlamini-8a5861208/" target="_blank"
                     rel="noopener noreferrer" class="u-link">LinkedIn</a>
                   <a href="work/" class="u-link">Portfolio</a>
-                  <a href="cv/thabo-dlamini-master-cv.pdf" download="Thabo-Dlamini-Master-CV.pdf" class="u-link">Master
-                    CV (PDF)</a>
                 </div>
               </div>
             </div>
@@ -479,48 +661,48 @@
 
     <!-- Client logo strip -->
     <section class="logo-strip" aria-label="Selected clients">
-      <p class="sr-only">Selected clients: Haus of Taste, Trace TV, Trinity Energy, Bitsync, Sentinaltech and Staticmob.</p>
+      <p class="sr-only">Selected clients: Haus of Taste, Trace TV, 5FM, Star 91.9 FM, Trinity Energy, Shell, Dunlop, Hi-Q, Tyrebox, Bitsync, Essops Home, Bubbles Plastics, Curtain &amp; Blind Workshop, Galleon Pharmacy, i22 Digital Agency, CAJ, Sentinaltech and Staticmob.</p>
       <div class="logo-strip__track">
         <ul class="logo-strip__group">
           <li class="logo-strip__item" data-logo="haus"><img src="assets/logos/haus-of-taste.png" alt="" draggable="false" /></li>
           <li class="logo-strip__item" data-logo="trace"><img src="assets/logos/trace.svg" alt="" draggable="false" /></li>
+          <li class="logo-strip__item" data-logo="5fm"><img src="assets/logos/5fm.png" alt="" draggable="false" /></li>
+          <li class="logo-strip__item" data-logo="star-919"><img src="assets/logos/star-919.png" alt="" draggable="false" /></li>
           <li class="logo-strip__item" data-logo="trinity"><img src="assets/logos/trinity-energy.png" alt="" draggable="false" /></li>
+          <li class="logo-strip__item" data-logo="shell"><img src="assets/logos/shell.png" alt="" draggable="false" /></li>
+          <li class="logo-strip__item" data-logo="dunlop"><img src="assets/logos/dunlop.png" alt="" draggable="false" /></li>
+          <li class="logo-strip__item" data-logo="hi-q"><img src="assets/logos/hi-q.png" alt="" draggable="false" /></li>
+          <li class="logo-strip__item" data-logo="tyrebox"><img src="assets/logos/tyrebox.png" alt="" draggable="false" /></li>
           <li class="logo-strip__item" data-logo="bitsync"><img src="assets/logos/bitsync.png" alt="" draggable="false" /></li>
+          <li class="logo-strip__item" data-logo="essops-home"><img src="assets/logos/essops-home.png" alt="" draggable="false" /></li>
+          <li class="logo-strip__item" data-logo="bubbles-plastics"><img src="assets/logos/bubbles-plastics.png" alt="" draggable="false" /></li>
+          <li class="logo-strip__item" data-logo="curtain-blind-workshop"><img src="assets/logos/curtain-blind-workshop.png" alt="" draggable="false" /></li>
+          <li class="logo-strip__item" data-logo="galleon-pharmacy"><img src="assets/logos/galleon-pharmacy.png" alt="" draggable="false" /></li>
+          <li class="logo-strip__item" data-logo="i22-digital"><img src="assets/logos/i22-digital.png" alt="" draggable="false" /></li>
+          <li class="logo-strip__item" data-logo="caj"><img src="assets/logos/caj.png" alt="" draggable="false" /></li>
           <li class="logo-strip__item" data-logo="sentinaltech"><img src="assets/logos/sentinaltech.png" alt="" draggable="false" /></li>
           <li class="logo-strip__item" data-logo="staticmob"><img src="assets/logos/staticmob.png" alt="" draggable="false" /></li>
-          <li class="logo-strip__item" data-logo="haus"><img src="assets/logos/haus-of-taste.png" alt="" draggable="false" /></li>
-          <li class="logo-strip__item" data-logo="trace"><img src="assets/logos/trace.svg" alt="" draggable="false" /></li>
-          <li class="logo-strip__item" data-logo="trinity"><img src="assets/logos/trinity-energy.png" alt="" draggable="false" /></li>
-          <li class="logo-strip__item" data-logo="bitsync"><img src="assets/logos/bitsync.png" alt="" draggable="false" /></li>
-          <li class="logo-strip__item" data-logo="sentinaltech"><img src="assets/logos/sentinaltech.png" alt="" draggable="false" /></li>
-          <li class="logo-strip__item" data-logo="staticmob"><img src="assets/logos/staticmob.png" alt="" draggable="false" /></li>
-          <li class="logo-strip__item" data-logo="haus"><img src="assets/logos/haus-of-taste.png" alt="" draggable="false" /></li>
-          <li class="logo-strip__item" data-logo="trace"><img src="assets/logos/trace.svg" alt="" draggable="false" /></li>
-          <li class="logo-strip__item" data-logo="trinity"><img src="assets/logos/trinity-energy.png" alt="" draggable="false" /></li>
-          <li class="logo-strip__item" data-logo="bitsync"><img src="assets/logos/bitsync.png" alt="" draggable="false" /></li>
-          <li class="logo-strip__item" data-logo="sentinaltech"><img src="assets/logos/sentinaltech.png" alt="" draggable="false" /></li>
-          <li class="logo-strip__item" data-logo="staticmob"><img src="assets/logos/staticmob.png" alt="" draggable="false" /></li>
-          </ul>
+        </ul>
         <ul class="logo-strip__group" aria-hidden="true">
           <li class="logo-strip__item" data-logo="haus"><img src="assets/logos/haus-of-taste.png" alt="" aria-hidden="true" draggable="false" /></li>
           <li class="logo-strip__item" data-logo="trace"><img src="assets/logos/trace.svg" alt="" aria-hidden="true" draggable="false" /></li>
+          <li class="logo-strip__item" data-logo="5fm"><img src="assets/logos/5fm.png" alt="" aria-hidden="true" draggable="false" /></li>
+          <li class="logo-strip__item" data-logo="star-919"><img src="assets/logos/star-919.png" alt="" aria-hidden="true" draggable="false" /></li>
           <li class="logo-strip__item" data-logo="trinity"><img src="assets/logos/trinity-energy.png" alt="" aria-hidden="true" draggable="false" /></li>
+          <li class="logo-strip__item" data-logo="shell"><img src="assets/logos/shell.png" alt="" aria-hidden="true" draggable="false" /></li>
+          <li class="logo-strip__item" data-logo="dunlop"><img src="assets/logos/dunlop.png" alt="" aria-hidden="true" draggable="false" /></li>
+          <li class="logo-strip__item" data-logo="hi-q"><img src="assets/logos/hi-q.png" alt="" aria-hidden="true" draggable="false" /></li>
+          <li class="logo-strip__item" data-logo="tyrebox"><img src="assets/logos/tyrebox.png" alt="" aria-hidden="true" draggable="false" /></li>
           <li class="logo-strip__item" data-logo="bitsync"><img src="assets/logos/bitsync.png" alt="" aria-hidden="true" draggable="false" /></li>
+          <li class="logo-strip__item" data-logo="essops-home"><img src="assets/logos/essops-home.png" alt="" aria-hidden="true" draggable="false" /></li>
+          <li class="logo-strip__item" data-logo="bubbles-plastics"><img src="assets/logos/bubbles-plastics.png" alt="" aria-hidden="true" draggable="false" /></li>
+          <li class="logo-strip__item" data-logo="curtain-blind-workshop"><img src="assets/logos/curtain-blind-workshop.png" alt="" aria-hidden="true" draggable="false" /></li>
+          <li class="logo-strip__item" data-logo="galleon-pharmacy"><img src="assets/logos/galleon-pharmacy.png" alt="" aria-hidden="true" draggable="false" /></li>
+          <li class="logo-strip__item" data-logo="i22-digital"><img src="assets/logos/i22-digital.png" alt="" aria-hidden="true" draggable="false" /></li>
+          <li class="logo-strip__item" data-logo="caj"><img src="assets/logos/caj.png" alt="" aria-hidden="true" draggable="false" /></li>
           <li class="logo-strip__item" data-logo="sentinaltech"><img src="assets/logos/sentinaltech.png" alt="" aria-hidden="true" draggable="false" /></li>
           <li class="logo-strip__item" data-logo="staticmob"><img src="assets/logos/staticmob.png" alt="" aria-hidden="true" draggable="false" /></li>
-          <li class="logo-strip__item" data-logo="haus"><img src="assets/logos/haus-of-taste.png" alt="" aria-hidden="true" draggable="false" /></li>
-          <li class="logo-strip__item" data-logo="trace"><img src="assets/logos/trace.svg" alt="" aria-hidden="true" draggable="false" /></li>
-          <li class="logo-strip__item" data-logo="trinity"><img src="assets/logos/trinity-energy.png" alt="" aria-hidden="true" draggable="false" /></li>
-          <li class="logo-strip__item" data-logo="bitsync"><img src="assets/logos/bitsync.png" alt="" aria-hidden="true" draggable="false" /></li>
-          <li class="logo-strip__item" data-logo="sentinaltech"><img src="assets/logos/sentinaltech.png" alt="" aria-hidden="true" draggable="false" /></li>
-          <li class="logo-strip__item" data-logo="staticmob"><img src="assets/logos/staticmob.png" alt="" aria-hidden="true" draggable="false" /></li>
-          <li class="logo-strip__item" data-logo="haus"><img src="assets/logos/haus-of-taste.png" alt="" aria-hidden="true" draggable="false" /></li>
-          <li class="logo-strip__item" data-logo="trace"><img src="assets/logos/trace.svg" alt="" aria-hidden="true" draggable="false" /></li>
-          <li class="logo-strip__item" data-logo="trinity"><img src="assets/logos/trinity-energy.png" alt="" aria-hidden="true" draggable="false" /></li>
-          <li class="logo-strip__item" data-logo="bitsync"><img src="assets/logos/bitsync.png" alt="" aria-hidden="true" draggable="false" /></li>
-          <li class="logo-strip__item" data-logo="sentinaltech"><img src="assets/logos/sentinaltech.png" alt="" aria-hidden="true" draggable="false" /></li>
-          <li class="logo-strip__item" data-logo="staticmob"><img src="assets/logos/staticmob.png" alt="" aria-hidden="true" draggable="false" /></li>
-          </ul>
+        </ul>
       </div>
     </section>
 
@@ -549,7 +731,7 @@
             <a href="work/">Portfolio</a>
             <a href="https://www.linkedin.com/in/thabo-dlamini-8a5861208/" target="_blank"
               rel="noopener noreferrer">LinkedIn</a>
-            <a href="cv/thabo-dlamini-master-cv.pdf" download="Thabo-Dlamini-Master-CV.pdf">Download CV</a>
+            <button type="button" data-cv-open aria-haspopup="dialog" aria-controls="cv-dialog">Download CV</button>
           </nav>
         </section>
 
@@ -580,6 +762,74 @@
       </div>
     </div>
   </footer>
+
+  <!-- CV Download Selection Dialog -->
+  <dialog id="cv-dialog" class="cv-dialog" aria-labelledby="cv-dialog-title">
+    <div class="cv-dialog-inner">
+      <div class="cv-dialog-head">
+        <div>
+          <p class="cv-dialog-kicker">CV / Resume</p>
+          <h2 class="cv-dialog-title" id="cv-dialog-title">Download My CV</h2>
+          <p class="cv-dialog-copy">Choose the CV that best matches the role or discipline.</p>
+        </div>
+        <button type="button" class="u-link cv-dialog-close" data-cv-close aria-label="Close CV download options">Close</button>
+      </div>
+      <ul class="cv-options cv-options--dialog">
+        <li>
+          <a class="cv-option" href="CV-Downloads/Thabo-Dlamini-Senior-Graphic-Digital-Designer-CV.pdf"
+            download="Thabo-Dlamini-Senior-Graphic-Digital-Designer-CV.pdf" type="application/pdf"
+            aria-label="Download CV Option 01: Senior Graphic and Digital Designer (PDF)">
+            <span class="cv-option-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z" />
+                <path d="M14 3v5h5" />
+                <path d="M9 13h6M9 17h4" />
+              </svg>
+            </span>
+            <span class="cv-option-body">
+              <span class="cv-option-label">Option 01</span>
+              <span class="cv-option-title">Senior Graphic &amp; Digital Designer</span>
+              <span class="cv-option-meta">CV / Resume &ndash; PDF</span>
+            </span>
+            <span class="cv-option-action">
+              <span>Download</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 4v11m0 0 4-4m-4 4-4-4M5 20h14" />
+              </svg>
+            </span>
+          </a>
+        </li>
+        <li>
+          <a class="cv-option" href="CV-Downloads/Thabo-Dlamini-Music-Composer-Sound-Designer-CV.pdf"
+            download="Thabo-Dlamini-Music-Composer-Sound-Designer-CV.pdf" type="application/pdf"
+            aria-label="Download CV Option 02: Music Composer and Sound Designer (PDF)">
+            <span class="cv-option-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z" />
+                <path d="M14 3v5h5" />
+                <path d="M9 13h6M9 17h4" />
+              </svg>
+            </span>
+            <span class="cv-option-body">
+              <span class="cv-option-label">Option 02</span>
+              <span class="cv-option-title">Music Composer &amp; Sound Designer</span>
+              <span class="cv-option-meta">CV / Resume &ndash; PDF</span>
+            </span>
+            <span class="cv-option-action">
+              <span>Download</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 4v11m0 0 4-4m-4 4-4-4M5 20h14" />
+              </svg>
+            </span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </dialog>
 </body>
 
 </html>

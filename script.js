@@ -152,6 +152,61 @@
     }
   });
 
+  // 3b. CV download selection dialog
+  const cvDialog = document.getElementById('cv-dialog');
+  const cvOpeners = document.querySelectorAll('[data-cv-open]');
+  let cvTrigger = null;
+
+  function handleCvClosed() {
+    body.style.overflow = menuOverlay.classList.contains('is-open') ? 'hidden' : '';
+    const trigger = cvTrigger;
+    cvTrigger = null;
+    if (!trigger) return;
+    if (trigger.closest('#menu-overlay')) openMenuBtn.focus({ preventScroll: true });
+    else trigger.focus({ preventScroll: true });
+  }
+
+  function openCvDialog(trigger) {
+    if (!cvDialog) return;
+    cvTrigger = trigger || null;
+    if (menuOverlay.classList.contains('is-open')) setMenuOpen(false, false);
+    if (typeof cvDialog.showModal === 'function') {
+      if (!cvDialog.open) cvDialog.showModal();
+    } else {
+      cvDialog.setAttribute('open', '');
+    }
+    body.style.overflow = 'hidden';
+    const closeBtn = cvDialog.querySelector('[data-cv-close]');
+    if (closeBtn) closeBtn.focus({ preventScroll: true });
+  }
+
+  function closeCvDialog() {
+    if (!cvDialog || !cvDialog.open) return;
+    if (typeof cvDialog.close === 'function') cvDialog.close();
+    else {
+      cvDialog.removeAttribute('open');
+      handleCvClosed();
+    }
+  }
+
+  if (cvDialog) {
+    // Never leave the dialog open on landing, reload, or back/forward restore.
+    if (cvDialog.open) cvDialog.close();
+    window.addEventListener('pageshow', () => {
+      if (cvDialog.open) closeCvDialog();
+    });
+    cvOpeners.forEach(trigger => {
+      trigger.addEventListener('click', () => openCvDialog(trigger));
+    });
+    cvDialog.querySelectorAll('[data-cv-close]').forEach(btn => {
+      btn.addEventListener('click', closeCvDialog);
+    });
+    cvDialog.addEventListener('close', handleCvClosed);
+    cvDialog.addEventListener('click', event => {
+      if (event.target === cvDialog) closeCvDialog();
+    });
+  }
+
   const resume = document.querySelector('.resume-sections');
   const panels = Array.from(resume.querySelectorAll('.resume-section'));
   const index = document.createElement('nav');
